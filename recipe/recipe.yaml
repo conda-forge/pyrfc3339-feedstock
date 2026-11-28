@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyrfc3339
-  version: "2.1.1"
+  version: "2.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/pyRFC3339/${{ name }}-${{ version }}.tar.gz
-  sha256: b144d63819bd4c1ebf9cb57e12f4cba567fcf23d6e8f2f829ba9c7810ea4b951
+  sha256: 87a8c8567da96b618e5604e9a9e9bf6eaaa9cf676181b78edb63d29a00f110f9
 
 build:
   number: 0
